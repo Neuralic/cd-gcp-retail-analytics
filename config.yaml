@@ -1,0 +1,7 @@
+# Demo-safe config placeholders
+project_id: YOUR_PROJECT_ID
+topic_name: retail-events
+dataset_name: retail_analytics
+table_name: sales_data
+bucket_name: retail-raw-logs
+region: us-central1
